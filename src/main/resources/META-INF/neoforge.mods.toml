@@ -1,0 +1,58 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+showAsResourcePack = false
+
+[[mods]]
+modId = "bpmaterials"
+version = "1.1.0"
+displayName = "Backpack Materials (client)"
+description = '''
+Client-side only. Makes the Forgematica material list also count items inside the
+Sophisticated Backpacks in your inventory and Curios slots. Read-only: it never moves items.
+'''
+
+[[mixins]]
+config = "bpmaterials.mixins.json"
+
+[[dependencies.bpmaterials]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.bpmaterials]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.bpmaterials]]
+modId = "forgematica"
+type = "required"
+versionRange = "[0.4.2,0.5)"
+ordering = "AFTER"
+side = "CLIENT"
+
+[[dependencies.bpmaterials]]
+modId = "sophisticatedbackpacks"
+type = "required"
+versionRange = "[3.26.14,3.27)"
+ordering = "AFTER"
+side = "CLIENT"
+
+[[dependencies.bpmaterials]]
+modId = "sophisticatedcore"
+type = "required"
+versionRange = "[1.5.17,1.6)"
+ordering = "AFTER"
+side = "CLIENT"
+
+[[dependencies.bpmaterials]]
+modId = "curios"
+type = "optional"
+versionRange = "[9.0,)"
+ordering = "AFTER"
+side = "CLIENT"
