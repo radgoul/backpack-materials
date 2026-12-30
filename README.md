@@ -2,9 +2,21 @@
 
 A Minecraft mod (NeoForge 1.21.1). Forgematica's material list doesn't see what is in your Sophisticated Backpacks. This counts it too, and shows how much of each item is in a backpack.
 
-**Install:** put `dist/bpmaterials-1.1.0.jar` in your mods folder. You need Forgematica 0.4.2 and Sophisticated Backpacks 3.26.14. Only you need it, not the server.
+Only you need it, not the server.
 
 **Status:** it builds against the exact versions below, but has not been checked much in the game yet.
+
+## Play it with Miladycraft
+
+This was made for [Miladycraft](https://github.com/remiliacorporation/miladycraft), Remilia's Minecraft pack, and matches the versions in pack 1.6.72 (checked 30 December 2026).
+
+1. Install Miladycraft the way [its page](https://github.com/remiliacorporation/miladycraft#install) says, and start it once.
+2. Close the game. Miladycraft has the backpacks but not Forgematica, so first add [Forgematica 0.4.2](https://modrinth.com/mod/forgematica/versions) and [MaFgLib 0.4.3](https://modrinth.com/mod/mafglib/versions). Put [`bpmaterials-1.1.0.jar`](dist/bpmaterials-1.1.0.jar) in the `mods` folder of your Miladycraft instance.
+3. Start Miladycraft and play.
+
+It is an extra that isn't part of the official pack. If an update of the pack removes it, put it back. If the game doesn't start after a big update, take it out again: it may need a new version.
+
+Playing another pack? You need Forgematica 0.4.2, MaFgLib 0.4.3 and Sophisticated Backpacks 3.26.14.
 
 ## Details
 
@@ -70,7 +82,7 @@ outside those ranges stops the game from starting with a clear message; check th
 ### Build it yourself
 Java 21 and a Prism Launcher instance with these mods. Set the instance name at the top of `build.ps1`, then run `powershell -ExecutionPolicy Bypass -File build.ps1`.
 
-Licence: MIT. Not made by or connected to Forgematica or Sophisticated Backpacks.
+Licence: MIT. Not made by or connected to Forgematica, Sophisticated Backpacks or Remilia.
 
 ```
 ⠀  ⠀⣠⠶⠾⠟⠃⠀⠀⠀⠀⠀⠀⠈⠙⠳⣆

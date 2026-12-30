@@ -7,9 +7,11 @@ showAsResourcePack = false
 modId = "bpmaterials"
 version = "1.1.0"
 displayName = "Backpack Materials (client)"
+displayURL = "https://github.com/radgoul/backpack-materials"
 description = '''
 Client-side only. Makes the Forgematica material list also count items inside the
 Sophisticated Backpacks in your inventory and Curios slots. Read-only: it never moves items.
+Made to play with Miladycraft: https://github.com/remiliacorporation/miladycraft
 '''
 
 [[mixins]]
